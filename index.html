@@ -166,8 +166,8 @@
     <div class="w-full max-w-md bg-white rounded-3xl shadow-2xl border border-teal-200/60 overflow-hidden">
       <div class="bg-[#0B2447] px-6 py-6 text-white text-center relative border-b-4 border-[#14B8A6]">
         <div class="w-20 h-20 mx-auto rounded-2xl bg-yellow p-1.5 flex items-center justify-center shadow-lg mb-3 ring-4 ring-teal-400/30 overflow-hidden">
-     <img src="logo-sekolah.png" alt="Logo Sekolah" class="w-full h-full object-contain" />
-   </div>
+          <img src="logo-sekolah.png" alt="Logo Sekolah" class="w-full h-full object-contain" onerror="this.onerror=null;this.src='https://placehold.co/80x80/0B2447/F59E0B?text=SKSM';" />
+        </div>
         <h1 class="text-xl font-extrabold tracking-tight">e-Surat SERIMA</h1>
         <p class="text-xs text-teal-200 mt-1">Sistem Surat Rasmi SK Seri Macap</p>
         <div id="login-school-badge" class="mt-3 inline-block px-3 py-1 rounded-full bg-teal-950/80 border border-teal-400/40 text-[11px] font-bold text-amber-300">
@@ -216,8 +216,8 @@
       <div class="w-full px-4 lg:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
         <div class="flex items-center gap-3">
           <div class="w-20 h-20 mx-auto rounded-2xl bg-yellow p-1.5 flex items-center justify-center shadow-lg mb-3 ring-4 ring-teal-400/30 overflow-hidden">
-     <img src="logo-sekolah.png" alt="Logo Sekolah" class="w-full h-full object-contain" />
-   </div>
+            <img src="logo-sekolah.png" alt="Logo Sekolah" class="w-full h-full object-contain" onerror="this.onerror=null;this.src='https://placehold.co/80x80/0B2447/F59E0B?text=SKSM';" />
+          </div>
           <div>
             <div class="flex items-center gap-2">
               <span class="font-extrabold text-base tracking-tight">e-Surat SERIMA</span>
@@ -227,16 +227,6 @@
             </div>
             <p class="text-[11px] text-teal-200">Sistem Surat Rasmi SK Seri Macap</p>
           </div>
-        </div>
-
-        <div class="flex items-center gap-3">
-          <div class="text-right">
-            <div id="header-user-name" class="text-xs font-extrabold text-white">ADMIN SISTEM</div>
-            <div id="header-user-role" class="text-[10px] font-bold text-amber-300 uppercase">ADMIN SISTEM</div>
-          </div>
-          <button type="button" onclick="logoutSystem()" class="px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-[#0B2447] text-xs font-extrabold shadow-xs transition cursor-pointer">
-            Log Keluar
-          </button>
         </div>
       </div>
       <!-- Jalur Pemisah Bawah Header (Turquoise & Gold Accent) -->
@@ -248,28 +238,41 @@
 
       <!-- Bar Navigasi Tab Sebelah Kiri -->
       <aside class="w-full md:w-64 shrink-0 bg-[#0B2447] text-white border-t md:border-t-0 md:border-r border-teal-500/20 no-print">
-        <div class="p-3 md:sticky md:top-0 flex md:flex-col gap-1.5 overflow-x-auto">
-          <button type="button" id="tab-btn-dashboard" onclick="switchTab('dashboard')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap md:whitespace-normal transition cursor-pointer bg-white text-[#0B2447] border-l-4 border-[#14B8A6] shadow-xs">
-            Dashboard Utama
-          </button>
-          <button type="button" id="tab-btn-program" onclick="switchTab('program')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
-            Pendaftaran Aktiviti / Program
-          </button>
-          <button type="button" id="tab-btn-generator" onclick="switchTab('generator')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
-            Daftar Borang & Surat
-          </button>
-          <button type="button" id="tab-btn-combined" onclick="switchTab('combined')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
-            Semak & Hantar
-          </button>
-          <button type="button" id="tab-btn-students" onclick="switchTab('students')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
-            Pangkalan Data Murid (APDM)
-          </button>
-          <button type="button" id="tab-btn-logs" onclick="switchTab('logs')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
-            Arkib
-          </button>
-          <button type="button" id="tab-btn-admin" onclick="switchTab('admin')" class="nav-tab-btn hidden text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-amber-300 hover:bg-teal-900/40">
-            Tetapan Admin
-          </button>
+        <div class="p-3 md:sticky md:top-0 md:min-h-[calc(100vh-88px)] flex flex-col justify-between gap-3">
+          <div class="flex md:flex-col gap-1.5 overflow-x-auto">
+            <button type="button" id="tab-btn-dashboard" onclick="switchTab('dashboard')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-extrabold whitespace-nowrap md:whitespace-normal transition cursor-pointer bg-white text-[#0B2447] border-l-4 border-[#14B8A6] shadow-xs">
+              Dashboard Utama
+            </button>
+            <button type="button" id="tab-btn-program" onclick="switchTab('program')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
+              Pendaftaran Aktiviti / Program
+            </button>
+            <button type="button" id="tab-btn-generator" onclick="switchTab('generator')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
+              Daftar Borang & Surat
+            </button>
+            <button type="button" id="tab-btn-combined" onclick="switchTab('combined')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
+              Semak & Hantar
+            </button>
+            <button type="button" id="tab-btn-students" onclick="switchTab('students')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
+              Pangkalan Data Murid (APDM)
+            </button>
+            <button type="button" id="tab-btn-logs" onclick="switchTab('logs')" class="nav-tab-btn text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-slate-200 hover:bg-teal-900/40">
+              Arkib
+            </button>
+            <button type="button" id="tab-btn-admin" onclick="switchTab('admin')" class="nav-tab-btn hidden text-left px-3.5 py-2.5 rounded-xl text-xs font-bold whitespace-nowrap md:whitespace-normal transition cursor-pointer text-amber-300 hover:bg-teal-900/40">
+              Tetapan Admin
+            </button>
+          </div>
+
+          <!-- Profil Pengguna & Log Keluar (Bawah Bar Kiri) -->
+          <div class="pt-3 border-t border-teal-500/20 flex md:flex-col items-center md:items-stretch justify-between gap-2.5">
+            <div class="text-left md:px-1 min-w-0">
+              <div id="header-user-name" class="text-xs font-extrabold text-white truncate">ADMIN SISTEM</div>
+              <div id="header-user-role" class="text-[10px] font-bold text-amber-300 uppercase">ADMIN SISTEM</div>
+            </div>
+            <button type="button" onclick="logoutSystem()" class="shrink-0 px-3.5 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-[#0B2447] text-xs font-extrabold shadow-xs transition cursor-pointer text-center">
+              Log Keluar
+            </button>
+          </div>
         </div>
       </aside>
 
@@ -306,38 +309,15 @@
         <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-xs">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
             <div>
-              <h2 class="text-sm font-extrabold text-slate-800">Pintasan Pantas Penjana Borang Rasmi KPM</h2>
-              <p class="text-xs text-slate-500">Klik mana-mana borang untuk membuat pengisian maklumat segera.</p>
+              <h2 class="text-sm font-extrabold text-slate-800">Analisa Pengisian Mengikut Unit</h2>
+              <p class="text-xs text-slate-500">Statistik bilangan program berdaftar dan permohonan surat rasmi mengikut unit sekolah.</p>
             </div>
-            <button type="button" onclick="switchTab('combined')" class="px-4 py-2 rounded-xl bg-kpm-navy hover:bg-kpm-royal text-white text-xs font-extrabold shadow-xs cursor-pointer">
-              Buka Janaan Surat
-            </button>
+            <span id="unit-analytics-total-badge" class="px-3 py-1 rounded-full bg-blue-50 text-kpm-navy text-xs font-extrabold">
+              0 Jumlah Pengisian
+            </span>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-            <button type="button" onclick="quickOpenForm('kebenaran')" class="text-left p-4 rounded-2xl border border-slate-200 hover:border-kpm-navy hover:bg-blue-50/40 transition cursor-pointer">
-              <div class="text-[11px] font-extrabold text-kpm-blue uppercase">Borang 01</div>
-              <div class="text-xs font-extrabold text-slate-800 mt-1">Surat Akuan Kebenaran Ibu Bapa</div>
-              <div class="text-[11px] text-slate-500 mt-1">Individu / Pukal + Pengisytiharan Penyakit</div>
-            </button>
-
-            <button type="button" onclick="quickOpenForm('kesihatan')" class="text-left p-4 rounded-2xl border border-slate-200 hover:border-kpm-navy hover:bg-blue-50/40 transition cursor-pointer">
-              <div class="text-[11px] font-extrabold text-emerald-600 uppercase">Borang 02</div>
-              <div class="text-xs font-extrabold text-slate-800 mt-1">Borang Perakuan Kesihatan Murid</div>
-              <div class="text-[11px] text-slate-500 mt-1">Rekod Perubatan, Tetanus & Kumpulan Darah</div>
-            </button>
-
-            <button type="button" onclick="quickOpenForm('gambar')" class="text-left p-4 rounded-2xl border border-slate-200 hover:border-kpm-navy hover:bg-blue-50/40 transition cursor-pointer">
-              <div class="text-[11px] font-extrabold text-amber-600 uppercase">Borang 03</div>
-              <div class="text-xs font-extrabold text-slate-800 mt-1">Surat Kebenaran Merakam Gambar</div>
-              <div class="text-[11px] text-slate-500 mt-1">Kebenaran Gambar / Audio / Video Rasmi</div>
-            </button>
-
-            <button type="button" onclick="quickOpenForm('kenderaan')" class="text-left p-4 rounded-2xl border border-slate-200 hover:border-kpm-navy hover:bg-blue-50/40 transition cursor-pointer">
-              <div class="text-[11px] font-extrabold text-purple-600 uppercase">Borang 04</div>
-              <div class="text-xs font-extrabold text-slate-800 mt-1">Borang Kenderaan Sendiri Guru</div>
-              <div class="text-[11px] text-slate-500 mt-1">Lampiran SPI Bil. 3/2019 (Maks 5 Murid)</div>
-            </button>
+          <div id="dashboard-unit-analytics-grid" class="grid grid-cols-1 md:grid-cols-3 gap-4">
           </div>
         </div>
 
@@ -376,6 +356,14 @@
             <h2 id="program-form-title" class="text-sm font-extrabold text-slate-800 mb-4">Daftar Aktiviti / Program Baharu</h2>
             <form onsubmit="saveProgramRecord(event)" class="space-y-3 text-xs">
               <input type="hidden" id="prog-edit-id" value="" />
+              <div>
+                <label class="block font-bold text-slate-700 mb-1">Unit *</label>
+                <select id="prog-unit" required class="w-full border border-slate-300 rounded-xl px-3 py-2 font-bold text-slate-800 bg-slate-50 focus:bg-white">
+                  <option value="UNIT KURIKULUM">UNIT KURIKULUM</option>
+                  <option value="UNIT HAL EHWAL MURID">UNIT HAL EHWAL MURID</option>
+                  <option value="UNIT KOKURIKULUM" selected>UNIT KOKURIKULUM</option>
+                </select>
+              </div>
               <div>
                 <label class="block font-bold text-slate-700 mb-1">Nama Aktiviti / Program *</label>
                 <input type="text" id="prog-name" required placeholder="CTH: KEJOHANAN OLAHRAGA MSSD" class="w-full border border-slate-300 rounded-xl px-3 py-2 uppercase font-bold" />
@@ -755,6 +743,13 @@
       <!-- TAB 7: TETAPAN ADMIN SISTEM                                         -->
       <!-- =================================================================== -->
       <section id="tab-admin" class="tab-panel hidden space-y-6">
+        <!-- Butang Simpan Profil Sekolah (Atas - Di Luar Kad) -->
+        <div class="flex justify-end">
+          <button type="button" onclick="saveSchoolProfileSettings()" class="px-6 py-2.5 rounded-xl bg-kpm-navy hover:bg-kpm-royal text-white text-xs font-extrabold shadow-sm cursor-pointer">
+            Simpan Profil Sekolah
+          </button>
+        </div>
+
         <div class="bg-white rounded-2xl p-6 border border-slate-200 shadow-xs space-y-4">
           <div class="border-b border-slate-100 pb-3">
             <h2 class="text-sm font-extrabold text-slate-800">Profil Sekolah, Logo Rasmi &amp; Cop Bulat Sekolah</h2>
@@ -772,21 +767,16 @@
                 <input type="text" id="admin-school-code" oninput="updateSchoolConfigField('code', this.value)" class="w-full border border-slate-300 rounded-xl px-3 py-2 uppercase font-bold" />
               </div>
               <div class="sm:col-span-2">
+                <label class="block font-bold text-slate-700 mb-1">Alamat Sekolah</label>
+                <input type="text" id="admin-school-address" oninput="updateSchoolConfigField('address', this.value)" class="w-full border border-slate-300 rounded-xl px-3 py-2 uppercase font-bold" />
+              </div>
+              <div class="sm:col-span-2">
                 <label class="block font-bold text-slate-700 mb-1">Nama Dalam Cop Rasmi (Cop Bulat Sekolah)</label>
                 <input type="text" id="admin-school-stamp-name" oninput="updateSchoolConfigField('stampName', this.value)" placeholder="CTH: SEKOLAH KEBANGSAAN SERI MACAP" class="w-full border border-slate-300 rounded-xl px-3 py-2 uppercase font-bold placeholder:font-normal placeholder:text-slate-400" />
               </div>
               <div class="sm:col-span-2">
-                <label class="block font-bold text-slate-700 mb-1">Alamat Sekolah</label>
-                <input type="text" id="admin-school-address" oninput="updateSchoolConfigField('address', this.value)" class="w-full border border-slate-300 rounded-xl px-3 py-2 uppercase font-bold" />
-              </div>
-              <div>
                 <label class="block font-bold text-slate-700 mb-1">No. Telefon Sekolah</label>
                 <input type="text" id="admin-school-phone" oninput="updateSchoolConfigField('phone', this.value)" class="w-full border border-slate-300 rounded-xl px-3 py-2 font-bold" />
-              </div>
-              <div class="flex items-end">
-                <button type="button" onclick="saveSchoolProfileSettings()" class="w-full py-2 px-4 rounded-xl bg-kpm-navy hover:bg-kpm-royal text-white font-extrabold cursor-pointer">
-                  Simpan Profil Sekolah
-                </button>
               </div>
             </div>
 
@@ -936,6 +926,13 @@
               </tbody>
             </table>
           </div>
+        </div>
+
+        <!-- Butang Simpan Profil Sekolah (Bawah - Di Luar Kad) -->
+        <div class="flex justify-end pt-2">
+          <button type="button" onclick="saveSchoolProfileSettings()" class="px-6 py-2.5 rounded-xl bg-kpm-navy hover:bg-kpm-royal text-white text-xs font-extrabold shadow-sm cursor-pointer">
+            Simpan Profil Sekolah
+          </button>
         </div>
       </section>
 
@@ -1224,14 +1221,9 @@
     };
 
     let systemUsersDB = [
-      { id: 'usr-admin-1', name: 'ADMIN SISTEM (PENYELARAS ICT / DATA)', role: 'admin', password: 'admin123' },
-      { id: 'usr-pentadbir-1', name: 'HJ. ZULKIFLI BIN ABD RAHMAN (GURU BESAR)', role: 'pentadbir', password: 'admin123' },
-      { id: 'usr-pentadbir-2', name: 'PN. NORAZLINA BINTI KAMARUDIN (PK PENTADBIRAN)', role: 'pentadbir', password: 'admin123' },
-      { id: 'usr-pentadbir-3', name: 'EN. MOHD RAZALI BIN HASSAN (PK HEM)', role: 'pentadbir', password: 'admin123' },
-      { id: 'usr-pentadbir-4', name: 'PN. SITI MARIAM BINTI YUSOF (PK KOKURIKULUM)', role: 'pentadbir', password: 'admin123' },
-      { id: 'usr-guru-1', name: 'CIKGU SITI NURHALIZA BINTI AHMAD (GURU)', role: 'guru', password: 'guru123' },
-      { id: 'usr-guru-2', name: 'CIKGU AHMAD ZAKI BIN ISMAIL (GURU)', role: 'guru', password: 'guru123' },
-      { id: 'usr-staf-1', name: 'PN. ROHANA BINTI OTHMAN (PEMBANTU TADBIR)', role: 'staf', password: 'guru123' }
+      { id: 'usr-admin-1', name: 'ADMIN', role: 'admin', password: 'admin123' },
+      { id: 'usr-pentadbir-1', name: 'PENTADBIR', role: 'pentadbir', password: 'admin123' },
+      { id: 'usr-guru-1', name: 'GURU', role: 'guru', password: 'guru123' }
     ];
 
     let currentLoggedInUser = null;
@@ -1255,6 +1247,7 @@
     let programsDB = [
       {
         id: 'prog-1',
+        unit: 'UNIT KOKURIKULUM',
         name: 'KEJOHANAN MERENTAS DESA MSSD KLUANG 2026',
         date: '15 FEBRUARI 2026',
         level: 'PERINGKAT DAERAH',
@@ -1266,6 +1259,7 @@
       },
       {
         id: 'prog-2',
+        unit: 'UNIT KOKURIKULUM',
         name: 'PERKHEMAHAN PERDANA UNIT BERUNIFORM 2026',
         date: '24 HINGGA 26 APRIL 2026',
         level: 'PERINGKAT SEKOLAH',
@@ -1740,9 +1734,10 @@
     function populateFrontUserSelect() {
       const sel = document.getElementById('front-login-user');
       if (!sel) return;
-      sel.innerHTML = systemUsersDB.map(u => {
+      sel.innerHTML = `<option value="">-- Sila Pilih ID Pengguna --</option>` + systemUsersDB.map(u => {
         return `<option value="${escapeHtml(u.id)}">${escapeHtml(u.name)}</option>`;
       }).join('');
+      sel.value = '';
       updateHeaderSchoolBranding();
     }
 
@@ -4103,15 +4098,23 @@
       if (!container) return;
 
       if (programsDB.length === 0) {
-        container.innerHTML = `<div class="p-6 text-center text-xs font-semibold text-slate-400 border border-dashed border-slate-200 rounded-xl">Tiada aktiviti / program berdaftar. Sila daftar program baharu di sebelah kiri.</div>`;
+        container.innerHTML = `<div class="p-6 text-center text-xs font-semibold text-slate-400 border border-dashed border-slate-200 rounded-2xl">Tiada aktiviti / program berdaftar lagi.</div>`;
         return;
       }
 
-      container.innerHTML = programsDB.map((p, idx) => `
+      container.innerHTML = programsDB.map((p, idx) => {
+        const unitLabel = (p.unit || 'UNIT KOKURIKULUM').toUpperCase();
+        const unitBadgeClass = unitLabel === 'UNIT KURIKULUM'
+          ? 'bg-blue-100 text-blue-800'
+          : unitLabel === 'UNIT HAL EHWAL MURID'
+            ? 'bg-emerald-100 text-emerald-800'
+            : 'bg-purple-100 text-purple-800';
+        return `
         <div class="p-4 rounded-2xl border border-slate-200 hover:border-kpm-navy/40 bg-slate-50/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div class="space-y-1">
-            <div class="flex items-center gap-2">
+            <div class="flex flex-wrap items-center gap-2">
               <span class="px-2 py-0.5 rounded-md bg-kpm-navy text-white text-[10px] font-extrabold">#${idx + 1}</span>
+              <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold ${unitBadgeClass}">${escapeHtml(unitLabel)}</span>
               <span class="text-xs font-extrabold text-slate-800">${escapeHtml(p.name)}</span>
             </div>
             <div class="text-[11px] text-slate-600 font-semibold">
@@ -4130,7 +4133,8 @@
             </button>
           </div>
         </div>
-      `).join('');
+      `;
+      }).join('');
     }
 
     function saveProgramRecord(e) {
@@ -4138,6 +4142,7 @@
       const editId = document.getElementById('prog-edit-id').value;
       const rec = {
         id: editId || ('prog-' + Date.now()),
+        unit: (document.getElementById('prog-unit').value || 'UNIT KOKURIKULUM').toUpperCase(),
         name: document.getElementById('prog-name').value.trim().toUpperCase(),
         date: document.getElementById('prog-date').value.trim().toUpperCase(),
         level: document.getElementById('prog-level').value.trim().toUpperCase(),
@@ -4167,6 +4172,7 @@
       if (!p) return;
       document.getElementById('program-form-title').textContent = 'Kemaskini Aktiviti / Program';
       document.getElementById('prog-edit-id').value = p.id;
+      document.getElementById('prog-unit').value = (p.unit || 'UNIT KOKURIKULUM').toUpperCase();
       document.getElementById('prog-name').value = p.name;
       document.getElementById('prog-date').value = p.date;
       document.getElementById('prog-level').value = p.level;
@@ -4180,6 +4186,8 @@
     function resetProgramForm() {
       document.getElementById('program-form-title').textContent = 'Daftar Aktiviti / Program Baharu';
       document.getElementById('prog-edit-id').value = '';
+      const unitEl = document.getElementById('prog-unit');
+      if (unitEl) unitEl.value = 'UNIT KOKURIKULUM';
       ['prog-name', 'prog-date', 'prog-level', 'prog-venue', 'prog-organizer', 'prog-managed', 'prog-letter-date', 'prog-ref-no'].forEach(id => {
         const el = document.getElementById(id);
         if (el) el.value = '';
@@ -4206,7 +4214,6 @@
       activeState.combinedForms[formKey] = isChecked;
       if (formKey === 'kenderaan') {
         activeState.isKenderaanFormActive = isChecked;
-        activeState.activeFormType = isChecked ? 'kenderaan' : '';
         updateGeneratorSectionsVisibility();
       }
       activeState.combinedPreviewPage = 1;
@@ -4215,90 +4222,66 @@
 
     function setCombinedGenerationMode(mode) {
       activeState.combinedGenerationMode = mode;
-      const bulkBtn = document.getElementById('comb-mode-bulk-btn');
-      const singleBtn = document.getElementById('comb-mode-single-btn');
-      const bulkBox = document.getElementById('comb-bulk-box');
-      const singleBox = document.getElementById('comb-single-box');
+      const btnBulk = document.getElementById('comb-mode-bulk-btn');
+      const btnSingle = document.getElementById('comb-mode-single-btn');
+      const boxBulk = document.getElementById('comb-bulk-box');
+      const boxSingle = document.getElementById('comb-single-box');
 
       if (mode === 'bulk') {
-        if (bulkBtn) bulkBtn.className = 'py-2 px-3 rounded-xl text-xs font-extrabold bg-kpm-navy text-white cursor-pointer';
-        if (singleBtn) singleBtn.className = 'py-2 px-3 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 cursor-pointer';
-        if (bulkBox) bulkBox.classList.remove('hidden');
-        if (singleBox) singleBox.classList.add('hidden');
+        if (btnBulk) btnBulk.className = 'py-2 px-3 rounded-xl text-xs font-extrabold bg-kpm-navy text-white cursor-pointer';
+        if (btnSingle) btnSingle.className = 'py-2 px-3 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 cursor-pointer';
+        if (boxBulk) boxBulk.classList.remove('hidden');
+        if (boxSingle) boxSingle.classList.add('hidden');
       } else {
-        if (singleBtn) singleBtn.className = 'py-2 px-3 rounded-xl text-xs font-extrabold bg-kpm-navy text-white cursor-pointer';
-        if (bulkBtn) bulkBtn.className = 'py-2 px-3 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 cursor-pointer';
-        if (singleBox) singleBox.classList.remove('hidden');
-        if (bulkBox) bulkBox.classList.add('hidden');
+        if (btnSingle) btnSingle.className = 'py-2 px-3 rounded-xl text-xs font-extrabold bg-kpm-navy text-white cursor-pointer';
+        if (btnBulk) btnBulk.className = 'py-2 px-3 rounded-xl text-xs font-bold bg-slate-100 text-slate-700 cursor-pointer';
+        if (boxSingle) boxSingle.classList.remove('hidden');
+        if (boxBulk) boxBulk.classList.add('hidden');
       }
-      renderCombinedTabUI();
-      renderCombinedPreview();
-    }
-
-    function selectCombinedSingleStudent(stId) {
-      activeState.combinedSingleStudentId = stId || '';
       activeState.combinedPreviewPage = 1;
       renderCombinedTabUI();
       renderCombinedPreview();
     }
 
-    function toggleCombinedBulkStudent(stId) {
-      const idx = activeState.combinedStudentIds.indexOf(stId);
-      if (idx >= 0) {
-        activeState.combinedStudentIds.splice(idx, 1);
-      } else {
-        activeState.combinedStudentIds.push(stId);
-      }
-      renderCombinedTabUI();
-      renderCombinedPreview();
-    }
-
     function renderCombinedTabUI() {
-      const savedIdsForProg = (activeState.selectedProgramId && Array.isArray(programSavedStudentsMap[activeState.selectedProgramId]))
-        ? programSavedStudentsMap[activeState.selectedProgramId]
-        : [];
-      const savedStudentsPool = savedIdsForProg
-        .map(id => studentsDB.find(s => s.id === id))
-        .filter(Boolean);
+      const combChkKenderaan = document.getElementById('comb-chk-kenderaan');
+      if (combChkKenderaan) combChkKenderaan.checked = Boolean(activeState.combinedForms.kenderaan);
 
       const badge = document.getElementById('comb-selected-students-badge');
-      const count = activeState.combinedGenerationMode === 'single'
-        ? (activeState.combinedSingleStudentId && activeState.combinedSingleStudentId !== 'BLANK' ? 1 : 0)
-        : activeState.combinedStudentIds.length;
-      if (badge) badge.textContent = `${count} Murid`;
+      if (badge) {
+        const count = activeState.combinedGenerationMode === 'single'
+          ? (activeState.combinedSingleStudentId && activeState.combinedSingleStudentId !== 'BLANK' ? 1 : 0)
+          : activeState.combinedStudentIds.length;
+        badge.textContent = `${count} Murid`;
+      }
 
-      const sCls = document.getElementById('comb-single-class-filter')?.value || 'ALL';
-      const sList = savedStudentsPool.filter(s => sCls === 'ALL' || s.className === sCls);
+      const sClass = document.getElementById('comb-single-class-filter')?.value || 'ALL';
+      const filteredSingle = studentsDB.filter(s => sClass === 'ALL' || s.className === sClass);
       const singleSel = document.getElementById('comb-single-student-select');
       if (singleSel) {
         singleSel.innerHTML =
-          `<option value="">-- Sila Pilih Nama Murid Disimpan --</option>` +
           `<option value="BLANK">[ BORANG KOSONG / TANPA NAMA MURID ]</option>` +
-          sList.map(s => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)} (${escapeHtml(s.className)})</option>`).join('');
-        singleSel.value = activeState.combinedSingleStudentId || '';
+          filteredSingle.map(s => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.name)} (${escapeHtml(s.className)})</option>`).join('');
+        singleSel.value = activeState.combinedSingleStudentId || 'BLANK';
       }
 
-      const bCls = document.getElementById('comb-class-filter')?.value || 'ALL';
+      const bClass = document.getElementById('comb-class-filter')?.value || 'ALL';
       const bQuery = (document.getElementById('comb-search-input')?.value || '').trim().toLowerCase();
-      const bList = savedStudentsPool.filter(s => {
-        const matchCls = bCls === 'ALL' || s.className === bCls;
-        const matchQ = !bQuery || s.name.toLowerCase().includes(bQuery) || s.ic.toLowerCase().includes(bQuery);
-        return matchCls && matchQ;
+      const filteredBulk = studentsDB.filter(s => {
+        const matchClass = bClass === 'ALL' || s.className === bClass;
+        const matchQuery = !bQuery || s.name.toLowerCase().includes(bQuery) || s.ic.toLowerCase().includes(bQuery);
+        return matchClass && matchQuery;
       });
 
       const checklist = document.getElementById('comb-student-checklist');
       if (checklist) {
-        if (!activeState.selectedProgramId) {
-          checklist.innerHTML = `<div class="p-3 text-center text-xs text-slate-400">Sila pilih Program / Aktiviti terlebih dahulu.</div>`;
-        } else if (savedStudentsPool.length === 0) {
-          checklist.innerHTML = `<div class="p-3 text-center text-xs text-amber-700 font-semibold">Tiada murid disimpan bagi program ini. Sila pilih &amp; simpan senarai murid di tab Daftar Borang &amp; Surat.</div>`;
-        } else if (bList.length === 0) {
-          checklist.innerHTML = `<div class="p-3 text-center text-xs text-slate-400">Tiada murid disimpan sepadan dengan tapisan.</div>`;
+        if (filteredBulk.length === 0) {
+          checklist.innerHTML = `<div class="p-3 text-center text-xs text-slate-400">Tiada murid dijumpai.</div>`;
         } else {
-          checklist.innerHTML = bList.map(s => {
+          checklist.innerHTML = filteredBulk.map(s => {
             const checked = activeState.combinedStudentIds.includes(s.id) ? 'checked' : '';
             return `
-              <label class="flex items-center justify-between px-3 py-2 hover:bg-white cursor-pointer text-xs">
+              <label class="flex items-center justify-between px-3 py-1.5 hover:bg-white cursor-pointer text-xs">
                 <div class="flex items-center gap-2">
                   <input type="checkbox" ${checked} onchange="toggleCombinedBulkStudent('${escapeHtml(s.id)}')" class="rounded text-kpm-navy" />
                   <span class="font-bold text-slate-800">${escapeHtml(s.name)}</span>
@@ -4311,145 +4294,23 @@
       }
     }
 
-    // =========================================================================
-    // 13. DASHBOARD UTAMA & ARKIB REKOD
-    // =========================================================================
-    function renderDashboardStatsAndTable() {
-      const elStudents = document.getElementById('stat-total-students');
-      const elPrograms = document.getElementById('stat-total-programs');
-      const elApproved = document.getElementById('stat-approved-docs');
-      const elPending = document.getElementById('stat-pending-docs');
-
-      const approvedCount = generationLogs.filter(l => l.status === 'DISAHKAN').length;
-      const pendingCount = generationLogs.filter(l => l.status !== 'DISAHKAN').length;
-
-      if (elStudents) elStudents.textContent = studentsDB.length;
-      if (elPrograms) elPrograms.textContent = programsDB.length;
-      if (elApproved) elApproved.textContent = approvedCount;
-      if (elPending) elPending.textContent = pendingCount;
-
-      const tbody = document.getElementById('dashboard-applications-tbody');
-      if (!tbody) return;
-
-      const canApprove = currentLoggedInUser && (currentLoggedInUser.role === 'admin' || currentLoggedInUser.role === 'pentadbir');
-
-      if (generationLogs.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="5" class="py-6 text-center text-slate-400 font-semibold">Tiada permohonan janaan surat direkodkan lagi.</td></tr>`;
-        return;
-      }
-
-      tbody.innerHTML = generationLogs.map((log, idx) => {
-        const isApproved = log.status === 'DISAHKAN';
-        const statusBadge = isApproved
-          ? `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">DISAHKAN (${escapeHtml(log.verifierName || '')})</span>`
-          : `<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-[10px] font-extrabold">MENUNGGU PENGESAHAN</span>`;
-
-        return `
-          <tr class="hover:bg-slate-50">
-            <td class="py-3 px-4 font-bold text-slate-600">${idx + 1}</td>
-            <td class="py-3 px-4 font-extrabold text-slate-800">${escapeHtml(log.programName)}</td>
-            <td class="py-3 px-4 text-slate-600">${escapeHtml(log.generatedAt)}</td>
-            <td class="py-3 px-4">${statusBadge}</td>
-            <td class="py-3 px-4 text-right space-x-1 whitespace-nowrap">
-              <button type="button" onclick="loadLogIntoCombinedEditor('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold cursor-pointer">
-                Pratonton
-              </button>
-              ${canApprove
-                ? `<button type="button" onclick="openApprovalModal('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 text-[11px] font-extrabold cursor-pointer">
-                     Sahkan
-                   </button>`
-                : ''
-              }
-              <button type="button" ${!isApproved ? 'disabled' : ''} onclick="downloadLogDOCXById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApproved ? 'bg-blue-600 hover:bg-blue-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">
-                DOCX
-              </button>
-              <button type="button" ${!isApproved ? 'disabled' : ''} onclick="downloadLogPDFById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApproved ? 'bg-rose-600 hover:bg-rose-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">
-                PDF
-              </button>
-            </td>
-          </tr>
-        `;
-      }).join('');
+    function selectCombinedSingleStudent(stId) {
+      activeState.combinedSingleStudentId = stId;
+      activeState.combinedPreviewPage = 1;
+      renderCombinedTabUI();
+      renderCombinedPreview();
     }
 
-    function renderLogsTable() {
-      const tbody = document.getElementById('logs-table-tbody');
-      const badge = document.getElementById('logs-count-badge');
-      if (badge) badge.textContent = `${generationLogs.length} Rekod`;
-      if (!tbody) return;
-
-      const isAdminOrPentadbir = currentLoggedInUser && (currentLoggedInUser.role === 'admin' || currentLoggedInUser.role === 'pentadbir');
-
-      if (generationLogs.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-400 font-semibold">Tiada rekod dalam arkib.</td></tr>`;
-        return;
+    function toggleCombinedBulkStudent(stId) {
+      const idx = activeState.combinedStudentIds.indexOf(stId);
+      if (idx >= 0) {
+        activeState.combinedStudentIds.splice(idx, 1);
+      } else {
+        activeState.combinedStudentIds.push(stId);
       }
-
-      tbody.innerHTML = generationLogs.map((log, idx) => {
-        const isApproved = log.status === 'DISAHKAN';
-        const statusBadge = isApproved
-          ? `<span class="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">DISAHKAN</span>`
-          : `<span class="px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 text-[10px] font-extrabold">MENUNGGU</span>`;
-
-        return `
-          <tr class="hover:bg-slate-50">
-            <td class="py-3 px-4 font-bold text-slate-600">${idx + 1}</td>
-            <td class="py-3 px-4 font-extrabold text-slate-800">${escapeHtml(log.programName)}</td>
-            <td class="py-3 px-4 text-slate-600">${escapeHtml(log.generatedAt)}</td>
-            <td class="py-3 px-4">${statusBadge}</td>
-            <td class="py-3 px-4 text-center space-x-1 whitespace-nowrap">
-              <button type="button" onclick="loadLogIntoCombinedEditor('${escapeHtml(log.id)}', false)" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-800 text-[11px] font-bold cursor-pointer">
-                Buka
-              </button>
-              <button type="button" onclick="loadLogIntoCombinedEditor('${escapeHtml(log.id)}', true)" class="px-2.5 py-1 rounded-lg bg-blue-100 hover:bg-blue-200 text-blue-900 text-[11px] font-extrabold cursor-pointer">
-                Kemaskini
-              </button>
-              ${isAdminOrPentadbir
-                ? `<button type="button" onclick="openApprovalModal('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 text-[11px] font-extrabold cursor-pointer">
-                     Sahkan
-                   </button>
-                   <button type="button" onclick="deleteGenerationLogRecord('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 text-[11px] font-extrabold cursor-pointer">
-                     Padam
-                   </button>`
-                : ''
-              }
-            </td>
-            <td class="py-3 px-4 text-right space-x-1 whitespace-nowrap">
-              <button type="button" ${!isApproved ? 'disabled' : ''} onclick="downloadLogDOCXById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApproved ? 'bg-blue-600 hover:bg-blue-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">
-                DOCX
-              </button>
-              <button type="button" ${!isApproved ? 'disabled' : ''} onclick="downloadLogPDFById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApproved ? 'bg-rose-600 hover:bg-rose-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">
-                PDF
-              </button>
-            </td>
-          </tr>
-        `;
-      }).join('');
-    }
-
-    function loadLogIntoCombinedEditor(logId, isEditMode = false) {
-      const logItem = generationLogs.find(l => l.id === logId);
-      if (!logItem) return;
-      activeState.activeCombinedLogId = logItem.id;
-      if (logItem.programId) {
-        activeState.selectedProgramId = logItem.programId;
-        syncFormDataWithProgram();
-      }
-      if (logItem.snapshot) {
-        activeState.combinedForms = { ...logItem.snapshot.selectedForms };
-        activeState.isKenderaanFormActive = Boolean(activeState.combinedForms.kenderaan);
-        activeState.activeFormType = activeState.isKenderaanFormActive ? 'kenderaan' : '';
-        activeState.combinedStudentIds = [...(logItem.snapshot.studentIds || [])];
-        activeState.combinedChronicMap = { ...(logItem.snapshot.chronicMap || {}) };
-        if (Array.isArray(logItem.snapshot.drivers) && logItem.snapshot.drivers.length > 0) {
-          vehicleDriversDB = JSON.parse(JSON.stringify(logItem.snapshot.drivers));
-        }
-      }
-      renderProgramDropdowns();
-      switchTab('combined');
-      if (isEditMode) {
-        showToast('Mod Kemaskini Arkib aktif. Sila ubah pilihan dan tekan "Simpan Kemaskini Rekod Arkib".', 'info');
-      }
+      activeState.combinedPreviewPage = 1;
+      renderCombinedTabUI();
+      renderCombinedPreview();
     }
 
     function updateExistingLogFromCombinedEditor() {
@@ -4458,16 +4319,11 @@
         showToast('Tiada rekod arkib aktif untuk dikemaskini.', 'warning');
         return;
       }
-
-      const prog = programsDB.find(p => p.id === activeState.selectedProgramId);
       const studentIdsSnapshot = activeState.combinedGenerationMode === 'single'
         ? (activeState.combinedSingleStudentId === 'BLANK' ? [] : [activeState.combinedSingleStudentId])
         : [...activeState.combinedStudentIds];
 
-      if (prog) {
-        logItem.programId = prog.id;
-        logItem.programName = activeState.formData.programName || prog.name;
-      }
+      logItem.programName = activeState.formData.programName || logItem.programName;
       logItem.snapshot = {
         selectedForms: { ...activeState.combinedForms },
         studentIds: studentIdsSnapshot,
@@ -4479,172 +4335,105 @@
       renderCombinedPreview();
       renderDashboardStatsAndTable();
       renderLogsTable();
-      showToast('Rekod permohonan dalam arkib berjaya dikemaskini!', 'success');
+      showToast('Rekod arkib berjaya dikemaskini!', 'success');
     }
 
-    function deleteGenerationLogRecord(logId) {
-      if (!currentLoggedInUser || (currentLoggedInUser.role !== 'admin' && currentLoggedInUser.role !== 'pentadbir')) {
-        showToast('Akses ditolak. Hanya Admin Sistem dan Pentadbir Sekolah boleh memadam rekod arkib.', 'error');
-        return;
-      }
-      generationLogs = generationLogs.filter(l => l.id !== logId);
-      if (activeState.activeCombinedLogId === logId) {
-        activeState.activeCombinedLogId = null;
-      }
-      persistAllAppState();
-      renderDashboardStatsAndTable();
-      renderLogsTable();
-      showToast('Rekod permohonan dalam arkib telah dipadam.', 'info');
-    }
-
-    function openApprovalModal(logId) {
+    function openLogInCombinedEditor(logId) {
       const logItem = generationLogs.find(l => l.id === logId);
       if (!logItem) return;
-      activeState.activeModalLogId = logId;
-
-      document.getElementById('modal-app-title').textContent = logItem.programName;
-      const verifier = schoolConfig.admins.find(a => currentLoggedInUser && currentLoggedInUser.name.includes(a.name)) || schoolConfig.admins[0];
-      document.getElementById('modal-app-verifier-info').textContent = verifier
-        ? `Pengesah: ${verifier.name} (${verifier.position})`
-        : `Pengesah: ${currentLoggedInUser ? currentLoggedInUser.name : 'PENTADBIR'}`;
-
-      const todayIso = new Date().toISOString().split('T')[0];
-      document.getElementById('modal-approver-date').value = logItem.verifiedDateIso || todayIso;
-      document.getElementById('modal-chk-stamp').checked = logItem.showStamp !== false;
-      document.getElementById('modal-chk-digisign').checked = Boolean(logItem.showDigitalSignature);
-
-      const isApproved = logItem.status === 'DISAHKAN';
-      const btnDocx = document.getElementById('modal-btn-docx');
-      const btnPdf = document.getElementById('modal-btn-pdf');
-      if (isApproved) {
-        btnDocx.disabled = false;
-        btnDocx.className = 'px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold cursor-pointer';
-        btnPdf.disabled = false;
-        btnPdf.className = 'px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold cursor-pointer';
-      } else {
-        btnDocx.disabled = true;
-        btnDocx.className = 'px-3.5 py-2 rounded-xl bg-slate-200 text-slate-400 font-extrabold cursor-not-allowed';
-        btnPdf.disabled = true;
-        btnPdf.className = 'px-3.5 py-2 rounded-xl bg-slate-200 text-slate-400 font-extrabold cursor-not-allowed';
+      activeState.activeCombinedLogId = logItem.id;
+      activeState.selectedProgramId = logItem.programId || '';
+      ensureProgramFormDataForLog(logItem);
+      if (logItem.snapshot) {
+        activeState.combinedForms = { ...logItem.snapshot.selectedForms };
+        activeState.isKenderaanFormActive = Boolean(logItem.snapshot.selectedForms.kenderaan);
+        activeState.combinedStudentIds = [...(logItem.snapshot.studentIds || [])];
+        activeState.combinedChronicMap = { ...(logItem.snapshot.chronicMap || {}) };
+        if (Array.isArray(logItem.snapshot.drivers)) {
+          vehicleDriversDB = JSON.parse(JSON.stringify(logItem.snapshot.drivers));
+        }
+        activeState.combinedGenerationMode = 'bulk';
       }
-
-      document.getElementById('approval-modal').classList.remove('hidden');
-    }
-
-    function closeApprovalModal() {
-      document.getElementById('approval-modal').classList.add('hidden');
-      activeState.activeModalLogId = null;
-    }
-
-    function confirmApprovalFromModal() {
-      const logItem = generationLogs.find(l => l.id === activeState.activeModalLogId);
-      if (!logItem) return;
-
-      const verifier = schoolConfig.admins.find(a => currentLoggedInUser && currentLoggedInUser.name.includes(a.name)) || schoolConfig.admins[0];
-      const dateIso = document.getElementById('modal-approver-date').value;
-      const showStamp = document.getElementById('modal-chk-stamp').checked;
-      const showDigiSign = document.getElementById('modal-chk-digisign').checked;
-
-      logItem.status = 'DISAHKAN';
-      logItem.verifierId = verifier ? verifier.id : 'adm-1';
-      logItem.verifierName = verifier ? verifier.name : (currentLoggedInUser ? currentLoggedInUser.name : 'GURU BESAR');
-      logItem.verifierPosition = verifier ? verifier.position : 'GURU BESAR';
-      logItem.verifiedDateIso = dateIso;
-      logItem.verifiedDate = formatMalayDateFromISO(dateIso);
-      logItem.showStamp = showStamp;
-      logItem.showDigitalSignature = showDigiSign;
-
-      persistAllAppState();
-      renderDashboardStatsAndTable();
-      renderLogsTable();
-      if (activeState.activeCombinedLogId === logItem.id) {
-        renderCombinedPreview();
-      }
-      openApprovalModal(logItem.id);
-      showToast('Permohonan telah berjaya disahkan!', 'success');
-    }
-
-    function downloadModalLogDOCX() {
-      if (activeState.activeModalLogId) downloadLogDOCXById(activeState.activeModalLogId);
-    }
-
-    function downloadModalLogPDF() {
-      if (activeState.activeModalLogId) downloadLogPDFById(activeState.activeModalLogId);
+      activeState.combinedPreviewPage = 1;
+      renderProgramDropdowns();
+      switchTab('combined');
+      showToast(`Membuka rekod: ${logItem.programName}`, 'info');
     }
 
     // =========================================================================
-    // 14. PANGKALAN DATA MURID (INDIVIDU & PUKAL CSV)
+    // 13. PENGURUSAN PANGKALAN DATA MURID (APDM & MUAT NAIK CSV PUKAL)
     // =========================================================================
     function renderStudentDatabaseTable() {
       const tbody = document.getElementById('students-db-tbody');
       if (!tbody) return;
+      const clsFilter = document.getElementById('db-class-filter')?.value || 'ALL';
+      const query = (document.getElementById('db-search-input')?.value || '').trim().toLowerCase();
 
-      const cls = document.getElementById('db-class-filter')?.value || 'ALL';
-      const q = (document.getElementById('db-search-input')?.value || '').trim().toLowerCase();
-
-      const list = studentsDB.filter(s => {
-        const matchCls = cls === 'ALL' || s.className === cls;
-        const matchQ = !q || s.name.toLowerCase().includes(q) || s.ic.toLowerCase().includes(q) || (s.parentName || '').toLowerCase().includes(q);
+      const filtered = studentsDB.filter(s => {
+        const matchCls = clsFilter === 'ALL' || s.className === clsFilter;
+        const matchQ = !query ||
+          s.name.toLowerCase().includes(query) ||
+          s.ic.toLowerCase().includes(query) ||
+          (s.parentName || '').toLowerCase().includes(query);
         return matchCls && matchQ;
       });
 
-      if (list.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="6" class="py-6 text-center text-slate-400 font-semibold">Tiada rekod murid sepadan.</td></tr>`;
+      if (filtered.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-slate-400 font-semibold">Tiada rekod murid dijumpai.</td></tr>`;
         return;
       }
 
-      tbody.innerHTML = list.map((s, idx) => `
-        <tr class="hover:bg-slate-50">
-          <td class="py-3 px-4 font-bold text-slate-600">${idx + 1}</td>
+      tbody.innerHTML = filtered.map((s, idx) => `
+        <tr class="hover:bg-slate-50/80">
+          <td class="py-3 px-4 font-bold text-slate-500">${idx + 1}</td>
           <td class="py-3 px-4">
             <div class="font-extrabold text-slate-800">${escapeHtml(s.name)}</div>
-            <div class="text-[11px] text-slate-500">${escapeHtml(s.ic)}</div>
+            <div class="text-[11px] font-semibold text-slate-500">No. KP: ${escapeHtml(s.ic)}</div>
           </td>
           <td class="py-3 px-4 font-bold text-kpm-navy">${escapeHtml(s.className)}</td>
-          <td class="py-3 px-4 text-slate-700">${escapeHtml(s.parentName || '-')}</td>
-          <td class="py-3 px-4 text-slate-600">${escapeHtml(s.phone || '-')}</td>
-          <td class="py-3 px-4 text-right space-x-1.5 whitespace-nowrap">
-            <button type="button" onclick="openStudentModal('${escapeHtml(s.id)}')" class="px-3 py-1.5 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 text-[11px] font-extrabold cursor-pointer">
-              Kemaskini
-            </button>
-            <button type="button" onclick="deleteStudentRecord('${escapeHtml(s.id)}')" class="px-3 py-1.5 rounded-xl bg-rose-100 hover:bg-rose-200 text-rose-800 text-[11px] font-extrabold cursor-pointer">
-              Padam
-            </button>
+          <td class="py-3 px-4 font-semibold text-slate-700">${escapeHtml(s.parentName || '-')}</td>
+          <td class="py-3 px-4 font-bold text-slate-700">${escapeHtml(s.phone || '-')}</td>
+          <td class="py-3 px-4 text-right whitespace-nowrap">
+            <button type="button" onclick="openStudentModal('${escapeHtml(s.id)}')" class="px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 font-extrabold text-[11px] mr-1 cursor-pointer">Kemaskini</button>
+            <button type="button" onclick="deleteStudentRecord('${escapeHtml(s.id)}')" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 font-extrabold text-[11px] cursor-pointer">Padam</button>
           </td>
         </tr>
       `).join('');
     }
 
-    function openStudentModal(stId = '') {
-      const classSel = document.getElementById('st-class');
-      if (classSel) {
-        classSel.innerHTML = classOptionsList.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
+    function openStudentModal(editId = '') {
+      const modal = document.getElementById('student-modal');
+      const clsSel = document.getElementById('st-class');
+      if (clsSel) {
+        clsSel.innerHTML = classOptionsList.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join('');
       }
 
-      if (stId) {
-        const st = studentsDB.find(s => s.id === stId);
-        if (!st) return;
+      if (editId) {
+        const s = studentsDB.find(st => st.id === editId);
+        if (!s) return;
         document.getElementById('student-modal-title').textContent = 'Kemaskini Rekod Murid';
-        document.getElementById('st-edit-id').value = st.id;
-        document.getElementById('st-name').value = st.name;
-        document.getElementById('st-ic').value = st.ic;
-        document.getElementById('st-class').value = st.className;
-        document.getElementById('st-parent-name').value = st.parentName || '';
-        document.getElementById('st-parent-ic').value = st.parentIc || '';
-        document.getElementById('st-phone').value = st.phone || '';
-        document.getElementById('st-address').value = st.address || '';
+        document.getElementById('st-edit-id').value = s.id;
+        document.getElementById('st-name').value = s.name || '';
+        document.getElementById('st-ic').value = s.ic || '';
+        document.getElementById('st-class').value = s.className || (classOptionsList[0] || '');
+        document.getElementById('st-parent-name').value = s.parentName || '';
+        document.getElementById('st-parent-ic').value = s.parentIc || '';
+        document.getElementById('st-phone').value = s.phone || '';
+        document.getElementById('st-address').value = s.address || '';
       } else {
         document.getElementById('student-modal-title').textContent = 'Tambah Rekod Murid Individu';
         document.getElementById('st-edit-id').value = '';
         ['st-name', 'st-ic', 'st-parent-name', 'st-parent-ic', 'st-phone', 'st-address'].forEach(id => {
-          document.getElementById(id).value = '';
+          const el = document.getElementById(id);
+          if (el) el.value = '';
         });
       }
-      document.getElementById('student-modal').classList.remove('hidden');
+      if (modal) modal.classList.remove('hidden');
     }
 
     function closeStudentModal() {
-      document.getElementById('student-modal').classList.add('hidden');
+      const modal = document.getElementById('student-modal');
+      if (modal) modal.classList.add('hidden');
     }
 
     function saveStudentRecord(e) {
@@ -4653,10 +4442,10 @@
       const rec = {
         id: editId || ('st-' + Date.now()),
         name: document.getElementById('st-name').value.trim().toUpperCase(),
-        ic: document.getElementById('st-ic').value.trim(),
+        ic: document.getElementById('st-ic').value.trim().toUpperCase(),
         className: document.getElementById('st-class').value,
         parentName: document.getElementById('st-parent-name').value.trim().toUpperCase(),
-        parentIc: document.getElementById('st-parent-ic').value.trim(),
+        parentIc: document.getElementById('st-parent-ic').value.trim().toUpperCase(),
         phone: document.getElementById('st-phone').value.trim(),
         address: document.getElementById('st-address').value.trim().toUpperCase()
       };
@@ -4676,227 +4465,436 @@
     }
 
     function deleteStudentRecord(stId) {
-      const targetId = String(stId);
-      const beforeCount = studentsDB.length;
-      studentsDB = studentsDB.filter(s => String(s.id) !== targetId);
-
-      if (studentsDB.length === beforeCount) {
-        showToast('Rekod murid tidak ditemui untuk dipadam.', 'warning');
-        return;
-      }
-
-      Object.keys(programSavedStudentsMap).forEach(progId => {
-        if (Array.isArray(programSavedStudentsMap[progId])) {
-          programSavedStudentsMap[progId] = programSavedStudentsMap[progId].filter(id => String(id) !== targetId);
+      studentsDB = studentsDB.filter(s => s.id !== stId);
+      activeState.selectedBulkStudentIds = activeState.selectedBulkStudentIds.filter(id => id !== stId);
+      activeState.combinedStudentIds = activeState.combinedStudentIds.filter(id => id !== stId);
+      Object.keys(programSavedStudentsMap).forEach(pid => {
+        if (Array.isArray(programSavedStudentsMap[pid])) {
+          programSavedStudentsMap[pid] = programSavedStudentsMap[pid].filter(id => id !== stId);
         }
       });
-      activeState.selectedBulkStudentIds = activeState.selectedBulkStudentIds.filter(id => String(id) !== targetId);
-      activeState.combinedStudentIds = activeState.combinedStudentIds.filter(id => String(id) !== targetId);
-      if (String(activeState.selectedSingleStudentId) === targetId) activeState.selectedSingleStudentId = '';
-      if (String(activeState.combinedSingleStudentId) === targetId) activeState.combinedSingleStudentId = '';
-      dualVehicleStudentIds = dualVehicleStudentIds.filter(id => String(id) !== targetId);
-      vehicleDriversDB.forEach(d => {
-        if (Array.isArray(d.assignedStudentIds)) {
-          d.assignedStudentIds = d.assignedStudentIds.filter(id => String(id) !== targetId);
-        }
-      });
-
       persistAllAppState();
       refreshAllUI();
-      showToast('Rekod murid berjaya dipadam.', 'success');
+      showToast('Rekod murid telah dipadam.', 'info');
     }
 
     function openBulkStudentUploadModal() {
-      document.getElementById('bulk-student-modal').classList.remove('hidden');
+      const modal = document.getElementById('bulk-student-modal');
+      if (modal) modal.classList.remove('hidden');
     }
 
     function closeBulkStudentUploadModal() {
-      document.getElementById('bulk-student-modal').classList.add('hidden');
+      const modal = document.getElementById('bulk-student-modal');
+      if (modal) modal.classList.add('hidden');
     }
 
     function downloadStudentBulkTemplateCSV() {
-      const csvContent =
-        'NAMA_MURID,NO_KP_MURID,KELAS,NAMA_PENJAGA,NO_KP_PENJAGA,NO_TELEFON,ALAMAT\n' +
-        'MUHAMMAD ADAM BIN ALI,150101-01-5511,5 Bestari,ALI BIN ABU,800101-01-5511,012-3456789,"NO 10 JALAN SEKOLAH, 86200 SIMPANG RENGGAM, JOHOR"\n';
-      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const csvHeader = 'NAMA_MURID,NO_KP_MURID,KELAS,NAMA_PENJAGA,NO_KP_PENJAGA,NO_TELEFON,ALAMAT\n';
+      const csvSample = 'MUHAMMAD ALI BIN ABU,150101-01-5555,5 Bestari,ABU BIN BAKAR,800101-01-4444,012-3456789,"NO. 10, JALAN MERDEKA, 86200 SIMPANG RENGGAM, JOHOR"\n';
+      const blob = new Blob([csvHeader + csvSample], { type: 'text/csv;charset=utf-8;' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
       a.download = 'Templat_Murid_eSuratKPM.csv';
       document.body.appendChild(a);
       a.click();
-      a.remove();
-      URL.revokeObjectURL(url);
+      setTimeout(() => {
+        a.remove();
+        URL.revokeObjectURL(url);
+      }, 500);
+      showToast('Tapak templat CSV murid berjaya dimuat turun.', 'success');
+    }
+
+    function parseCSVLine(line) {
+      const result = [];
+      let current = '';
+      let inQuotes = false;
+      for (let i = 0; i < line.length; i++) {
+        const ch = line[i];
+        if (ch === '"') {
+          if (inQuotes && line[i + 1] === '"') {
+            current += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
+        } else if (ch === ',' && !inQuotes) {
+          result.push(current.trim());
+          current = '';
+        } else {
+          current += ch;
+        }
+      }
+      result.push(current.trim());
+      return result;
     }
 
     function processBulkStudentCSVUpload() {
-      const input = document.getElementById('bulk-student-csv-input');
-      if (!input || !input.files || !input.files[0]) {
+      const fileInput = document.getElementById('bulk-student-csv-input');
+      const file = fileInput && fileInput.files ? fileInput.files[0] : null;
+      if (!file) {
         showToast('Sila pilih fail CSV terlebih dahulu.', 'warning');
         return;
       }
+
+      const normalizeIC = (val) => String(val || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+
       const reader = new FileReader();
-      reader.onload = function (evt) {
-        const lines = evt.target.result.split(/\r?\n/).filter(l => l.trim());
-        let added = 0;
-        for (let i = 1; i < lines.length; i++) {
-          const cols = lines[i].split(',').map(c => c.replace(/^"|"$/g, '').trim());
-          if (!cols[0] || !cols[1]) continue;
-          studentsDB.push({
-            id: 'st-' + Date.now() + '-' + i,
-            name: cols[0].toUpperCase(),
-            ic: cols[1],
-            className: cols[2] || (classOptionsList[0] || '1 Bestari'),
-            parentName: (cols[3] || '').toUpperCase(),
-            parentIc: cols[4] || '',
-            phone: cols[5] || '',
-            address: (cols[6] || '').toUpperCase()
-          });
-          added++;
+      reader.onload = function (ev) {
+        const text = String(ev.target.result || '');
+        const lines = text.split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+        if (lines.length < 2) {
+          showToast('Fail CSV kosong atau tiada baris data murid.', 'error');
+          return;
         }
+        let added = 0;
+        let updated = 0;
+        for (let i = 1; i < lines.length; i++) {
+          const cols = parseCSVLine(lines[i]);
+          const name = (cols[0] || '').trim().toUpperCase();
+          const ic = (cols[1] || '').trim().toUpperCase();
+          const className = (cols[2] || '').trim() || (classOptionsList[0] || '1 Bestari');
+          if (!name || !ic) continue;
+
+          if (!classOptionsList.includes(className)) {
+            classRecordsDB.push({ className, teacherName: '' });
+            classOptionsList = classRecordsDB.map(c => c.className);
+          }
+
+          const normIc = normalizeIC(ic);
+          const existingIdx = studentsDB.findIndex(s => normalizeIC(s.ic) === normIc);
+
+          const parentName = (cols[3] || '').trim().toUpperCase();
+          const parentIc = (cols[4] || '').trim().toUpperCase();
+          const phone = (cols[5] || '').trim();
+          const address = (cols[6] || '').trim().toUpperCase();
+
+          if (existingIdx >= 0) {
+            const existing = studentsDB[existingIdx];
+            studentsDB[existingIdx] = {
+              ...existing,
+              name: name || existing.name,
+              ic: ic || existing.ic,
+              className: className || existing.className,
+              parentName: parentName || existing.parentName,
+              parentIc: parentIc || existing.parentIc,
+              phone: phone || existing.phone,
+              address: address || existing.address
+            };
+            updated++;
+          } else {
+            studentsDB.push({
+              id: 'st-' + Date.now() + '-' + i,
+              name,
+              ic,
+              className,
+              parentName,
+              parentIc,
+              phone,
+              address
+            });
+            added++;
+          }
+        }
+        fileInput.value = '';
         closeBulkStudentUploadModal();
         persistAllAppState();
         refreshAllUI();
-        showToast(`${added} rekod murid berjaya dimuat naik!`, 'success');
+        showToast(`Muat naik selesai: ${added} rekod baharu ditambah, ${updated} rekod sedia ada dikemaskini.`, 'success');
       };
-      reader.readAsText(input.files[0]);
+      reader.readAsText(file);
     }
 
     // =========================================================================
-    // 15. TETAPAN ADMIN (PROFIL SEKOLAH, PENTADBIR, KELAS & AKAUN PENGGUNA)
+    // 14. DASHBOARD, ARKIB & MODAL PENGESAHAN PENTADBIR / ADMIN
+    // =========================================================================
+    function renderDashboardStatsAndTable() {
+      const elStudents = document.getElementById('stat-total-students');
+      const elPrograms = document.getElementById('stat-total-programs');
+      const elApproved = document.getElementById('stat-approved-docs');
+      const elPending = document.getElementById('stat-pending-docs');
+      if (elStudents) elStudents.textContent = studentsDB.length;
+      if (elPrograms) elPrograms.textContent = programsDB.length;
+      if (elApproved) elApproved.textContent = generationLogs.filter(l => l.status === 'DISAHKAN').length;
+      if (elPending) elPending.textContent = generationLogs.filter(l => l.status !== 'DISAHKAN').length;
+
+      // Analisa Pengisian Mengikut Unit
+      const analyticsGrid = document.getElementById('dashboard-unit-analytics-grid');
+      const totalBadge = document.getElementById('unit-analytics-total-badge');
+      const totalLogs = generationLogs.length;
+      if (totalBadge) totalBadge.textContent = `${totalLogs} Jumlah Pengisian`;
+
+      if (analyticsGrid) {
+        const unitsMeta = [
+          {
+            key: 'UNIT KURIKULUM',
+            label: 'Unit Kurikulum',
+            border: 'border-blue-200',
+            bg: 'bg-blue-50/40',
+            badge: 'bg-blue-100 text-blue-800',
+            bar: 'bg-blue-600'
+          },
+          {
+            key: 'UNIT HAL EHWAL MURID',
+            label: 'Unit Hal Ehwal Murid',
+            border: 'border-emerald-200',
+            bg: 'bg-emerald-50/40',
+            badge: 'bg-emerald-100 text-emerald-800',
+            bar: 'bg-emerald-600'
+          },
+          {
+            key: 'UNIT KOKURIKULUM',
+            label: 'Unit Kokurikulum',
+            border: 'border-purple-200',
+            bg: 'bg-purple-50/40',
+            badge: 'bg-purple-100 text-purple-800',
+            bar: 'bg-purple-600'
+          }
+        ];
+
+        analyticsGrid.innerHTML = unitsMeta.map(u => {
+          const unitPrograms = programsDB.filter(p => (p.unit || 'UNIT KOKURIKULUM').toUpperCase() === u.key);
+          const unitLogs = generationLogs.filter(log => {
+            const matchedProg = programsDB.find(p => p.id === log.programId) || programsDB.find(p => p.name === log.programName);
+            const resolvedUnit = matchedProg ? (matchedProg.unit || 'UNIT KOKURIKULUM').toUpperCase() : 'UNIT KOKURIKULUM';
+            return resolvedUnit === u.key;
+          });
+          const approvedCount = unitLogs.filter(l => l.status === 'DISAHKAN').length;
+          const pendingCount = unitLogs.length - approvedCount;
+          const pct = totalLogs > 0 ? Math.round((unitLogs.length / totalLogs) * 100) : 0;
+
+          return `
+            <div class="p-4 rounded-2xl border ${u.border} ${u.bg} space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <span class="px-2.5 py-1 rounded-lg text-[10px] font-extrabold uppercase ${u.badge}">${escapeHtml(u.label)}</span>
+                <span class="text-xs font-extrabold text-slate-700">${pct}%</span>
+              </div>
+              <div class="flex items-end justify-between">
+                <div>
+                  <div class="text-2xl font-extrabold text-slate-900 leading-none">${unitLogs.length}</div>
+                  <div class="text-[11px] font-semibold text-slate-500 mt-1">Permohonan / Pengisian</div>
+                </div>
+                <div class="text-right">
+                  <div class="text-sm font-extrabold text-slate-800">${unitPrograms.length}</div>
+                  <div class="text-[11px] font-semibold text-slate-500">Program Berdaftar</div>
+                </div>
+              </div>
+              <div class="w-full h-2.5 bg-white rounded-full overflow-hidden border border-slate-200">
+                <div class="h-full ${u.bar} rounded-full transition-all duration-500" style="width: ${pct}%;"></div>
+              </div>
+              <div class="flex items-center justify-between text-[11px] font-bold pt-1 border-t border-slate-200/70">
+                <span class="text-emerald-700">✓ Disahkan: ${approvedCount}</span>
+                <span class="text-amber-700">⏳ Menunggu: ${pendingCount}</span>
+              </div>
+            </div>
+          `;
+        }).join('');
+      }
+
+      const tbody = document.getElementById('dashboard-applications-tbody');
+      if (!tbody) return;
+      if (generationLogs.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="5" class="py-8 text-center text-slate-400 font-semibold">Tiada permohonan surat direkodkan lagi.</td></tr>`;
+        return;
+      }
+
+      const canApprove = currentLoggedInUser && (currentLoggedInUser.role === 'admin' || currentLoggedInUser.role === 'pentadbir');
+
+      tbody.innerHTML = generationLogs.slice(0, 8).map((log, idx) => {
+        const isApp = log.status === 'DISAHKAN';
+        const statusBadge = isApp
+          ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">DISAHKAN</span>`
+          : `<span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-extrabold">MENUNGGU</span>`;
+
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-slate-500">${idx + 1}</td>
+            <td class="py-3 px-4 font-extrabold text-slate-800">${escapeHtml(log.programName)}</td>
+            <td class="py-3 px-4 text-slate-600 font-semibold">${escapeHtml(log.generatedAt)}</td>
+            <td class="py-3 px-4">${statusBadge}</td>
+            <td class="py-3 px-4 text-right whitespace-nowrap space-x-1">
+              ${canApprove
+                ? `<button type="button" onclick="openApprovalModal('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-kpm-navy hover:bg-kpm-royal text-white font-extrabold text-[11px] cursor-pointer">${isApp ? 'Semak Sah' : 'Sahkan'}</button>`
+                : ''
+              }
+              <button type="button" ${isApp ? '' : 'disabled'} onclick="downloadLogDOCXById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApp ? 'bg-blue-600 hover:bg-blue-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">DOCX</button>
+              <button type="button" ${isApp ? '' : 'disabled'} onclick="downloadLogPDFById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApp ? 'bg-rose-600 hover:bg-rose-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">PDF</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function renderLogsTable() {
+      const tbody = document.getElementById('logs-table-tbody');
+      const badge = document.getElementById('logs-count-badge');
+      if (badge) badge.textContent = `${generationLogs.length} Rekod`;
+      if (!tbody) return;
+
+      if (generationLogs.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-slate-400 font-semibold">Tiada rekod dalam arkib.</td></tr>`;
+        return;
+      }
+
+      const canApprove = currentLoggedInUser && (currentLoggedInUser.role === 'admin' || currentLoggedInUser.role === 'pentadbir');
+
+      tbody.innerHTML = generationLogs.map((log, idx) => {
+        const isApp = log.status === 'DISAHKAN';
+        const statusBadge = isApp
+          ? `<span class="px-2.5 py-0.5 rounded-full bg-emerald-100 text-emerald-800 text-[10px] font-extrabold">DISAHKAN</span><div class="text-[10px] text-slate-500 font-semibold mt-0.5">${escapeHtml(log.verifiedDate || '')}</div>`
+          : `<span class="px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-800 text-[10px] font-extrabold">MENUNGGU PENGESAHAN</span>`;
+
+        return `
+          <tr class="hover:bg-slate-50">
+            <td class="py-3 px-4 font-bold text-slate-500">${idx + 1}</td>
+            <td class="py-3 px-4">
+              <div class="font-extrabold text-slate-800">${escapeHtml(log.programName)}</div>
+              <div class="text-[11px] text-slate-500">${log.verifierName ? 'Pengesah: ' + escapeHtml(log.verifierName) : 'Belum ada pengesah'}</div>
+            </td>
+            <td class="py-3 px-4 font-semibold text-slate-600">${escapeHtml(log.generatedAt)}</td>
+            <td class="py-3 px-4">${statusBadge}</td>
+            <td class="py-3 px-4 text-center whitespace-nowrap space-x-1">
+              <button type="button" onclick="openLogInCombinedEditor('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 font-extrabold text-[11px] cursor-pointer">Buka</button>
+              ${canApprove
+                ? `<button type="button" onclick="openApprovalModal('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-kpm-navy hover:bg-kpm-royal text-white font-extrabold text-[11px] cursor-pointer">${isApp ? 'Kemaskini Sah' : 'Sahkan'}</button>`
+                : ''
+              }
+              <button type="button" onclick="deleteGenerationLog('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 font-extrabold text-[11px] cursor-pointer">Padam</button>
+            </td>
+            <td class="py-3 px-4 text-right whitespace-nowrap space-x-1">
+              <button type="button" ${isApp ? '' : 'disabled'} onclick="downloadLogDOCXById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApp ? 'bg-blue-600 hover:bg-blue-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">DOCX</button>
+              <button type="button" ${isApp ? '' : 'disabled'} onclick="downloadLogPDFById('${escapeHtml(log.id)}')" class="px-2.5 py-1 rounded-lg text-[11px] font-extrabold ${isApp ? 'bg-rose-600 hover:bg-rose-700 text-white cursor-pointer' : 'bg-slate-200 text-slate-400 cursor-not-allowed'}">PDF</button>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    function deleteGenerationLog(logId) {
+      generationLogs = generationLogs.filter(l => l.id !== logId);
+      if (activeState.activeCombinedLogId === logId) activeState.activeCombinedLogId = null;
+      persistAllAppState();
+      refreshAllUI();
+      showToast('Rekod arkib telah dipadam.', 'info');
+    }
+
+    function openApprovalModal(logId) {
+      const logItem = generationLogs.find(l => l.id === logId);
+      if (!logItem) return;
+      activeState.activeModalLogId = logId;
+
+      document.getElementById('modal-app-title').textContent = logItem.programName;
+      const defaultVerifier = schoolConfig.admins.find(a => a.id === logItem.verifierId) || schoolConfig.admins[0];
+      document.getElementById('modal-app-verifier-info').innerHTML = defaultVerifier
+        ? `Pengesah: ${escapeHtml(defaultVerifier.name)} (${escapeHtml(defaultVerifier.position)})`
+        : 'Pengesah belum didaftarkan.';
+
+      const todayIso = new Date().toISOString().split('T')[0];
+      document.getElementById('modal-approver-date').value = logItem.verifiedDateIso || todayIso;
+      document.getElementById('modal-chk-stamp').checked = logItem.showStamp !== false;
+      document.getElementById('modal-chk-digisign').checked = Boolean(logItem.showDigitalSignature);
+
+      const isApp = logItem.status === 'DISAHKAN';
+      const btnDocx = document.getElementById('modal-btn-docx');
+      const btnPdf = document.getElementById('modal-btn-pdf');
+      if (btnDocx && btnPdf) {
+        btnDocx.disabled = !isApp;
+        btnPdf.disabled = !isApp;
+        btnDocx.className = isApp ? 'px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold cursor-pointer' : 'px-3.5 py-2 rounded-xl bg-slate-200 text-slate-400 font-extrabold cursor-not-allowed';
+        btnPdf.className = isApp ? 'px-3.5 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-extrabold cursor-pointer' : 'px-3.5 py-2 rounded-xl bg-slate-200 text-slate-400 font-extrabold cursor-not-allowed';
+      }
+
+      document.getElementById('approval-modal').classList.remove('hidden');
+    }
+
+    function closeApprovalModal() {
+      document.getElementById('approval-modal').classList.add('hidden');
+    }
+
+    function confirmApprovalFromModal() {
+      const logItem = generationLogs.find(l => l.id === activeState.activeModalLogId);
+      if (!logItem) return;
+      const defaultVerifier = schoolConfig.admins.find(a => a.id === logItem.verifierId) || schoolConfig.admins[0];
+      const dateIso = document.getElementById('modal-approver-date').value;
+      const showStamp = document.getElementById('modal-chk-stamp').checked;
+      const showDigiSign = document.getElementById('modal-chk-digisign').checked;
+
+      logItem.status = showStamp ? 'DISAHKAN' : 'MENUNGGU PENGESAHAN';
+      logItem.verifierId = defaultVerifier ? defaultVerifier.id : '';
+      logItem.verifierName = defaultVerifier ? defaultVerifier.name : '';
+      logItem.verifierPosition = defaultVerifier ? defaultVerifier.position : '';
+      logItem.verifiedDateIso = dateIso;
+      logItem.verifiedDate = formatMalayDateFromISO(dateIso);
+      logItem.showStamp = showStamp;
+      logItem.showDigitalSignature = showDigiSign;
+
+      persistAllAppState();
+      closeApprovalModal();
+      refreshAllUI();
+      showToast('Status pengesahan permohonan berjaya disimpan!', 'success');
+    }
+
+    function downloadModalLogPDF() {
+      if (activeState.activeModalLogId) downloadLogPDFById(activeState.activeModalLogId);
+    }
+
+    function downloadModalLogDOCX() {
+      if (activeState.activeModalLogId) downloadLogDOCXById(activeState.activeModalLogId);
+    }
+
+    // =========================================================================
+    // 15. TETAPAN ADMIN SISTEM (PROFIL, DRIVE, PENTADBIR, KELAS & PENGGUNA)
     // =========================================================================
     function renderAdminSettingsUI() {
-      const setVal = (id, val) => {
-        const el = document.getElementById(id);
-        if (el) el.value = val || '';
-      };
+      const sName = document.getElementById('admin-school-name');
+      const sCode = document.getElementById('admin-school-code');
+      const sStampName = document.getElementById('admin-school-stamp-name');
+      const sAddr = document.getElementById('admin-school-address');
+      const sPhone = document.getElementById('admin-school-phone');
+      const gDrive = document.getElementById('admin-gdrive-url');
+      const gasApiEl = document.getElementById('admin-gas-api-url');
 
-      setVal('admin-school-name', schoolConfig.name);
-      setVal('admin-school-stamp-name', schoolConfig.stampName !== undefined ? schoolConfig.stampName : schoolConfig.name);
-      setVal('admin-school-code', schoolConfig.code);
-      setVal('admin-school-address', schoolConfig.address);
-      setVal('admin-school-phone', schoolConfig.phone);
-      setVal('admin-gdrive-url', schoolConfig.gdriveFolderUrl);
-      setVal('admin-gas-api-url', getActiveGasApiUrl());
+      if (sName) sName.value = schoolConfig.name || '';
+      if (sCode) sCode.value = schoolConfig.code || '';
+      if (sStampName) sStampName.value = schoolConfig.stampName || '';
+      if (sAddr) sAddr.value = schoolConfig.address || '';
+      if (sPhone) sPhone.value = schoolConfig.phone || '';
+      if (gDrive) gDrive.value = schoolConfig.gdriveFolderUrl || '';
+      if (gasApiEl) gasApiEl.value = getActiveGasApiUrl();
 
       const logoPrev = document.getElementById('admin-logo-preview');
-      if (logoPrev) logoPrev.innerHTML = getKPMLogoSVG(60);
+      if (logoPrev) logoPrev.innerHTML = getKPMLogoSVG(58);
       const stampPrev = document.getElementById('admin-stamp-preview');
-      if (stampPrev) stampPrev.innerHTML = getSchoolRoundStampSVG(76);
+      if (stampPrev) stampPrev.innerHTML = getSchoolRoundStampSVG(78);
 
-      // Pentadbir & Tandatangan Digital
-      const verGrid = document.getElementById('admin-verifiers-grid');
-      if (verGrid) {
-        verGrid.innerHTML = schoolConfig.admins.map(adm => `
-          <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2.5 text-xs">
-            <div class="flex items-start justify-between gap-2">
-              <div>
-                <div class="font-extrabold text-kpm-navy">${escapeHtml(adm.name)}</div>
-                <div class="text-[11px] font-bold text-slate-600">${escapeHtml(adm.position)} • KP: ${escapeHtml(adm.ic || '-')}</div>
-              </div>
-              <button type="button" onclick="removeAdminVerifier('${escapeHtml(adm.id)}')" class="text-[11px] font-bold text-rose-600 hover:underline cursor-pointer">Padam</button>
-            </div>
-            <div class="flex items-center gap-3">
-              <div class="w-32 h-12 rounded-xl bg-white border border-slate-200 flex items-center justify-center p-1">
-                ${adm.signatureDataUrl ? `<img src="${adm.signatureDataUrl}" alt="Sign" class="max-h-10 object-contain" />` : `<span class="text-[10px] text-slate-400">Tiada Tandatangan</span>`}
-              </div>
-              <label class="px-3 py-1.5 rounded-xl bg-kpm-navy hover:bg-kpm-royal text-white text-[11px] font-extrabold cursor-pointer">
-                Muat Naik Tandatangan
-                <input type="file" accept="image/*" onchange="uploadAdminSignature(event, '${escapeHtml(adm.id)}')" class="hidden" />
-              </label>
-            </div>
-          </div>
-        `).join('');
-      }
-
-      // Senarai Kelas & Guru Kelas (Nama Guru Pilihan + Susunan Atas/Bawah)
-      const clsBadge = document.getElementById('admin-classes-count-badge');
-      if (clsBadge) clsBadge.textContent = `${classRecordsDB.length} Kelas`;
-      const clsTbody = document.getElementById('admin-classes-tbody');
-      if (clsTbody) {
-        clsTbody.innerHTML = classRecordsDB.map((c, idx) => `
-          <tr class="hover:bg-slate-50">
-            <td class="py-2.5 px-4 font-bold text-slate-600 whitespace-nowrap">
-              <div class="flex items-center gap-1.5">
-                <span class="w-5 inline-block">${idx + 1}</span>
-                <button type="button" ${idx === 0 ? 'disabled' : ''} onclick="moveAdminClassOrder(${idx}, -1)" title="Naikkan kedudukan kelas" class="px-1.5 py-0.5 rounded font-extrabold ${idx === 0 ? 'bg-slate-100 text-slate-300 cursor-not-allowed' : 'bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer'}">▲</button>
-                <button type="button" ${idx === classRecordsDB.length - 1 ? 'disabled' : ''} onclick="moveAdminClassOrder(${idx}, 1)" title="Turunkan kedudukan kelas" class="px-1.5 py-0.5 rounded font-extrabold ${idx === classRecordsDB.length - 1 ? 'bg-slate-100 text-slate-300 cursor-not-allowed' : 'bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer'}">▼</button>
-              </div>
-            </td>
-            <td class="py-2.5 px-4 font-extrabold text-slate-800">${escapeHtml(c.className)}</td>
-            <td class="py-2.5 px-4 font-bold text-kpm-navy">${c.teacherName ? escapeHtml(c.teacherName) : '<span class="text-slate-400 font-normal">-</span>'}</td>
-            <td class="py-2.5 px-4 text-right space-x-1.5">
-              <button type="button" onclick="editAdminClassRecord(${idx})" class="px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 text-[11px] font-extrabold cursor-pointer">Edit</button>
-              <button type="button" onclick="deleteAdminClassRecord(${idx})" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 text-[11px] font-extrabold cursor-pointer">Padam</button>
-            </td>
-          </tr>
-        `).join('');
-      }
-
-      // Akaun Pengguna Sistem (Dengan butang susun ▲ / ▼)
-      const usrBadge = document.getElementById('sys-users-count-badge');
-      if (usrBadge) usrBadge.textContent = `${systemUsersDB.length} Pengguna`;
-      const usrTbody = document.getElementById('sys-users-tbody');
-      if (usrTbody) {
-        usrTbody.innerHTML = systemUsersDB.map((u, idx) => `
-          <tr class="hover:bg-slate-50">
-            <td class="py-2.5 px-4 font-bold text-slate-600 whitespace-nowrap">
-              <div class="flex items-center gap-1.5">
-                <span class="w-5 inline-block">${idx + 1}</span>
-                <button type="button" ${idx === 0 ? 'disabled' : ''} onclick="moveSystemUserOrder(${idx}, -1)" title="Naikkan susunan pengguna" class="px-1.5 py-0.5 rounded font-extrabold ${idx === 0 ? 'bg-slate-100 text-slate-300 cursor-not-allowed' : 'bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer'}">▲</button>
-                <button type="button" ${idx === systemUsersDB.length - 1 ? 'disabled' : ''} onclick="moveSystemUserOrder(${idx}, 1)" title="Turunkan susunan pengguna" class="px-1.5 py-0.5 rounded font-extrabold ${idx === systemUsersDB.length - 1 ? 'bg-slate-100 text-slate-300 cursor-not-allowed' : 'bg-slate-100 hover:bg-slate-200 text-slate-700 cursor-pointer'}">▼</button>
-              </div>
-            </td>
-            <td class="py-2.5 px-4 font-extrabold text-slate-800">${escapeHtml(u.name)}</td>
-            <td class="py-2.5 px-4 uppercase font-bold text-kpm-navy">${escapeHtml(u.role)}</td>
-            <td class="py-2.5 px-4 font-mono text-slate-600">${escapeHtml(u.password)}</td>
-            <td class="py-2.5 px-4">
-              <div class="flex items-center gap-1.5">
-                <input type="text" id="quick-pass-${escapeHtml(u.id)}" placeholder="Kata laluan baharu..." class="border border-slate-300 rounded-lg px-2 py-1 text-[11px] w-32" />
-                <button type="button" onclick="quickUpdateSysUserPassword('${escapeHtml(u.id)}')" class="px-2.5 py-1 rounded-lg bg-emerald-600 text-white text-[11px] font-bold cursor-pointer">Set</button>
-              </div>
-            </td>
-            <td class="py-2.5 px-4 text-right space-x-1 whitespace-nowrap">
-              <button type="button" onclick="openEditSysUserModal('${escapeHtml(u.id)}')" class="px-2.5 py-1 rounded-lg bg-amber-100 text-amber-900 text-[11px] font-extrabold cursor-pointer">Edit</button>
-              <button type="button" onclick="deleteSystemUser('${escapeHtml(u.id)}')" class="px-2.5 py-1 rounded-lg bg-rose-100 text-rose-800 text-[11px] font-extrabold cursor-pointer">Padam</button>
-            </td>
-          </tr>
-        `).join('');
-      }
-    }
-
-    function moveSystemUserOrder(idx, delta) {
-      const targetIdx = idx + delta;
-      if (targetIdx < 0 || targetIdx >= systemUsersDB.length) return;
-      const temp = systemUsersDB[idx];
-      systemUsersDB[idx] = systemUsersDB[targetIdx];
-      systemUsersDB[targetIdx] = temp;
-      persistAllAppState();
-      populateFrontUserSelect();
-      renderAdminSettingsUI();
-      showToast('Susunan akaun pengguna berjaya dikemaskini.', 'success');
+      renderAdminVerifiersGrid();
+      renderAdminClassesTable();
+      renderSystemUsersTable();
     }
 
     function updateSchoolConfigField(field, val) {
-      schoolConfig[field] = val.toUpperCase();
-      document.getElementById('admin-stamp-preview').innerHTML = getSchoolRoundStampSVG(76);
+      schoolConfig[field] = field === 'phone' ? val : val.toUpperCase();
+      const stampPrev = document.getElementById('admin-stamp-preview');
+      if (stampPrev) stampPrev.innerHTML = getSchoolRoundStampSVG(78);
       updateHeaderSchoolBranding();
     }
 
     function saveSchoolProfileSettings() {
       persistAllAppState();
-      showToast('Tetapan profil sekolah berjaya disimpan.', 'success');
+      renderCombinedPreview();
+      showToast('Profil sekolah & cop bulat rasmi berjaya disimpan!', 'success');
     }
 
-    function handleSchoolLogoUpload(e) {
-      const file = e.target.files && e.target.files[0];
+    function handleSchoolLogoUpload(event) {
+      const file = event.target.files && event.target.files[0];
       if (!file) return;
       const reader = new FileReader();
-      reader.onload = function (evt) {
-        schoolConfig.logoDataUrl = evt.target.result;
+      reader.onload = function (ev) {
+        schoolConfig.logoDataUrl = ev.target.result;
         persistAllAppState();
         renderAdminSettingsUI();
-        showToast('Logo sekolah berjaya dimuat naik.', 'success');
+        renderCombinedPreview();
+        showToast('Logo rasmi sekolah berjaya dimuat naik!', 'success');
       };
       reader.readAsDataURL(file);
     }
@@ -4905,69 +4903,135 @@
       schoolConfig.logoDataUrl = '';
       persistAllAppState();
       renderAdminSettingsUI();
-      showToast('Logo sekolah ditetapkan semula kepada logo KPM.', 'info');
+      renderCombinedPreview();
+      showToast('Logo sekolah ditetapkan semula kepada logo asal KPM.', 'info');
     }
 
     function saveGoogleDriveSettings() {
-      schoolConfig.gdriveFolderUrl = document.getElementById('admin-gdrive-url').value.trim();
+      const val = document.getElementById('admin-gdrive-url').value.trim();
+      schoolConfig.gdriveFolderUrl = val;
       persistAllAppState();
-      showToast('Pautan Google Drive berjaya disimpan.', 'success');
+      showToast('Pautan folder Google Drive berjaya disimpan!', 'success');
     }
 
     function saveGasApiEndpointSettings() {
-      const urlVal = (document.getElementById('admin-gas-api-url')?.value || '').trim();
-      schoolConfig.gasApiUrl = urlVal;
-      localStorage.setItem('esuratkpm_gas_api_url', urlVal);
+      const val = (document.getElementById('admin-gas-api-url').value || '').trim();
+      schoolConfig.gasApiUrl = val;
+      if (val) {
+        localStorage.setItem('esuratkpm_gas_api_url', val);
+      } else {
+        localStorage.removeItem('esuratkpm_gas_api_url');
+      }
       persistAllAppState();
       loadPersistedAppState();
-      showToast('URL API Google Apps Script berjaya disimpan & disegerakkan!', 'success');
+      showToast(val ? 'URL API Google Apps Script berjaya disimpan & disegerakkan!' : 'URL API dikosongkan.', 'success');
+    }
+
+    function renderAdminVerifiersGrid() {
+      const grid = document.getElementById('admin-verifiers-grid');
+      if (!grid) return;
+      grid.innerHTML = schoolConfig.admins.map(adm => `
+        <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70 space-y-2 text-xs">
+          <div class="flex items-start justify-between gap-2">
+            <div>
+              <div class="font-extrabold text-slate-800">${escapeHtml(adm.name)}</div>
+              <div class="text-[11px] font-bold text-kpm-navy">${escapeHtml(adm.position)}</div>
+              <div class="text-[11px] text-slate-500">No. KP: ${escapeHtml(adm.ic)}</div>
+            </div>
+            <button type="button" onclick="deleteAdminVerifier('${escapeHtml(adm.id)}')" class="px-2 py-1 rounded-lg bg-rose-100 text-rose-800 text-[10px] font-extrabold cursor-pointer">Padam</button>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-slate-200">
+            <div class="h-10 flex items-center">
+              ${adm.signatureDataUrl ? `<img src="${adm.signatureDataUrl}" alt="Tandatangan" class="h-9 object-contain" />` : `<span class="text-[10px] text-slate-400">Tiada tandatangan digital</span>`}
+            </div>
+            <label class="px-2.5 py-1 rounded-lg bg-kpm-navy text-white text-[10px] font-bold cursor-pointer">
+              Muat Naik TT
+              <input type="file" accept="image/*" onchange="handleVerifierSignatureUpload(event, '${escapeHtml(adm.id)}')" class="hidden" />
+            </label>
+          </div>
+        </div>
+      `).join('');
     }
 
     function addAdminVerifier(e) {
       e.preventDefault();
-      schoolConfig.admins.push({
-        id: 'adm-' + Date.now(),
-        name: document.getElementById('new-adm-name').value.trim().toUpperCase(),
-        ic: document.getElementById('new-adm-ic').value.trim(),
-        position: document.getElementById('new-adm-pos').value.trim().toUpperCase(),
-        signatureDataUrl: ''
-      });
+      const name = document.getElementById('new-adm-name').value.trim().toUpperCase();
+      const ic = document.getElementById('new-adm-ic').value.trim();
+      const position = document.getElementById('new-adm-pos').value.trim().toUpperCase();
+      schoolConfig.admins.push({ id: 'adm-' + Date.now(), name, ic, position, signatureDataUrl: '' });
       e.target.reset();
       persistAllAppState();
-      renderAdminSettingsUI();
-      showToast('Pentadbir pengesah berjaya ditambah.', 'success');
+      renderAdminVerifiersGrid();
+      showToast('Pentadbir sekolah berjaya ditambah.', 'success');
     }
 
-    function removeAdminVerifier(admId) {
+    function deleteAdminVerifier(admId) {
       schoolConfig.admins = schoolConfig.admins.filter(a => a.id !== admId);
       persistAllAppState();
-      renderAdminSettingsUI();
-      showToast('Rekod pentadbir dipadam.', 'info');
+      renderAdminVerifiersGrid();
+      showToast('Rekod pentadbir telah dipadam.', 'info');
     }
 
-    function uploadAdminSignature(e, admId) {
-      const file = e.target.files && e.target.files[0];
+    function handleVerifierSignatureUpload(event, admId) {
+      const file = event.target.files && event.target.files[0];
       if (!file) return;
       const reader = new FileReader();
-      reader.onload = function (evt) {
+      reader.onload = function (ev) {
         const adm = schoolConfig.admins.find(a => a.id === admId);
-        if (adm) adm.signatureDataUrl = evt.target.result;
-        persistAllAppState();
-        renderAdminSettingsUI();
-        showToast('Tandatangan digital berjaya disimpan.', 'success');
+        if (adm) {
+          adm.signatureDataUrl = ev.target.result;
+          persistAllAppState();
+          renderAdminVerifiersGrid();
+          renderCombinedPreview();
+          showToast(`Tandatangan digital bagi ${adm.name} berjaya disimpan.`, 'success');
+        }
       };
       reader.readAsDataURL(file);
+    }
+
+    function renderAdminClassesTable() {
+      const tbody = document.getElementById('admin-classes-tbody');
+      const badge = document.getElementById('admin-classes-count-badge');
+      if (badge) badge.textContent = `${classRecordsDB.length} Kelas`;
+      if (!tbody) return;
+
+      if (classRecordsDB.length === 0) {
+        tbody.innerHTML = `<tr><td colspan="4" class="py-6 text-center text-slate-400 font-semibold">Tiada kelas berdaftar.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = classRecordsDB.map((c, idx) => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 px-4 whitespace-nowrap">
+            <div class="flex items-center gap-1.5">
+              <span class="font-bold text-slate-600 w-5">${idx + 1}.</span>
+              <button type="button" ${idx === 0 ? 'disabled' : ''} onclick="moveAdminClassOrder(${idx}, -1)" class="px-1.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-extrabold ${idx === 0 ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'}">▲</button>
+              <button type="button" ${idx === classRecordsDB.length - 1 ? 'disabled' : ''} onclick="moveAdminClassOrder(${idx}, 1)" class="px-1.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-extrabold ${idx === classRecordsDB.length - 1 ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'}">▼</button>
+            </div>
+          </td>
+          <td class="py-2.5 px-4 font-extrabold text-kpm-navy">${escapeHtml(c.className)}</td>
+          <td class="py-2.5 px-4 font-semibold text-slate-700">${escapeHtml(c.teacherName || '-')}</td>
+          <td class="py-2.5 px-4 text-right whitespace-nowrap space-x-1">
+            <button type="button" onclick="editAdminClassRecord(${idx})" class="px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 text-[11px] font-extrabold cursor-pointer">Kemaskini</button>
+            <button type="button" onclick="deleteAdminClassRecord(${idx})" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 text-[11px] font-extrabold cursor-pointer">Padam</button>
+          </td>
+        </tr>
+      `).join('');
     }
 
     function saveAdminClassRecord(e) {
       e.preventDefault();
       const idxStr = document.getElementById('edit-class-index').value;
       const className = document.getElementById('new-class-name').value.trim();
-      const teacherName = (document.getElementById('new-class-teacher').value || '').trim().toUpperCase();
+      const teacherName = document.getElementById('new-class-teacher').value.trim().toUpperCase();
+      if (!className) return;
 
       if (idxStr !== '') {
-        classRecordsDB[parseInt(idxStr, 10)] = { className, teacherName };
-        showToast('Rekod kelas berjaya dikemaskini.', 'success');
+        const idx = parseInt(idxStr, 10);
+        if (classRecordsDB[idx]) {
+          classRecordsDB[idx] = { className, teacherName };
+          showToast('Maklumat kelas berjaya dikemaskini.', 'success');
+        }
       } else {
         classRecordsDB.push({ className, teacherName });
         showToast('Kelas baharu berjaya didaftarkan.', 'success');
@@ -4976,15 +5040,15 @@
       resetAdminClassForm();
       persistAllAppState();
       refreshAllUI();
-      renderAdminSettingsUI();
+      renderAdminClassesTable();
     }
 
     function editAdminClassRecord(idx) {
-      const rec = classRecordsDB[idx];
-      if (!rec) return;
-      document.getElementById('edit-class-index').value = idx;
-      document.getElementById('new-class-name').value = rec.className;
-      document.getElementById('new-class-teacher').value = rec.teacherName || '';
+      const c = classRecordsDB[idx];
+      if (!c) return;
+      document.getElementById('edit-class-index').value = String(idx);
+      document.getElementById('new-class-name').value = c.className;
+      document.getElementById('new-class-teacher').value = c.teacherName || '';
       document.getElementById('btn-save-class').textContent = 'Simpan';
       document.getElementById('btn-cancel-class-edit').classList.remove('hidden');
     }
@@ -4997,58 +5061,98 @@
       document.getElementById('btn-cancel-class-edit').classList.add('hidden');
     }
 
+    function moveAdminClassOrder(idx, delta) {
+      const newIdx = idx + delta;
+      if (newIdx < 0 || newIdx >= classRecordsDB.length) return;
+      const tmp = classRecordsDB[idx];
+      classRecordsDB[idx] = classRecordsDB[newIdx];
+      classRecordsDB[newIdx] = tmp;
+      classOptionsList = classRecordsDB.map(c => c.className);
+      persistAllAppState();
+      refreshAllUI();
+      renderAdminClassesTable();
+    }
+
     function deleteAdminClassRecord(idx) {
       classRecordsDB.splice(idx, 1);
       classOptionsList = classRecordsDB.map(c => c.className);
       persistAllAppState();
       refreshAllUI();
-      renderAdminSettingsUI();
+      renderAdminClassesTable();
       showToast('Rekod kelas telah dipadam.', 'info');
     }
 
-    function moveAdminClassOrder(idx, delta) {
-      const targetIdx = idx + delta;
-      if (targetIdx < 0 || targetIdx >= classRecordsDB.length) return;
-      const temp = classRecordsDB[idx];
-      classRecordsDB[idx] = classRecordsDB[targetIdx];
-      classRecordsDB[targetIdx] = temp;
-      classOptionsList = classRecordsDB.map(c => c.className);
-      persistAllAppState();
-      refreshAllUI();
-      renderAdminSettingsUI();
-      showToast('Kedudukan senarai kelas berjaya dikemaskini.', 'success');
+    function renderSystemUsersTable() {
+      const tbody = document.getElementById('sys-users-tbody');
+      const badge = document.getElementById('sys-users-count-badge');
+      if (badge) badge.textContent = `${systemUsersDB.length} Pengguna`;
+      if (!tbody) return;
+
+      tbody.innerHTML = systemUsersDB.map((u, idx) => `
+        <tr class="hover:bg-slate-50">
+          <td class="py-2.5 px-4 whitespace-nowrap">
+            <div class="flex items-center gap-1.5">
+              <span class="font-bold text-slate-600 w-5">${idx + 1}.</span>
+              <button type="button" ${idx === 0 ? 'disabled' : ''} onclick="moveSystemUserOrder(${idx}, -1)" class="px-1.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-extrabold ${idx === 0 ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'}">▲</button>
+              <button type="button" ${idx === systemUsersDB.length - 1 ? 'disabled' : ''} onclick="moveSystemUserOrder(${idx}, 1)" class="px-1.5 py-0.5 rounded bg-slate-100 hover:bg-slate-200 text-[10px] font-extrabold ${idx === systemUsersDB.length - 1 ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'}">▼</button>
+            </div>
+          </td>
+          <td class="py-2.5 px-4 font-extrabold text-slate-800">${escapeHtml(u.name)}</td>
+          <td class="py-2.5 px-4"><span class="px-2 py-0.5 rounded-full bg-slate-100 text-kpm-navy text-[10px] font-extrabold uppercase">${escapeHtml(u.role)}</span></td>
+          <td class="py-2.5 px-4 font-mono text-[11px] font-bold text-slate-700">${escapeHtml(u.password)}</td>
+          <td class="py-2.5 px-4">
+            <div class="flex gap-1">
+              <input type="text" id="quick-pass-${escapeHtml(u.id)}" placeholder="Baharu..." class="w-24 border border-slate-300 rounded-lg px-2 py-1 text-[11px]" />
+              <button type="button" onclick="quickUpdateUserPass('${escapeHtml(u.id)}')" class="px-2 py-1 rounded-lg bg-emerald-600 text-white text-[10px] font-extrabold cursor-pointer">Set</button>
+            </div>
+          </td>
+          <td class="py-2.5 px-4 text-right whitespace-nowrap space-x-1">
+            <button type="button" onclick="openEditSysUserModal('${escapeHtml(u.id)}')" class="px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 text-[11px] font-extrabold cursor-pointer">Kemaskini</button>
+            <button type="button" onclick="deleteSystemUser('${escapeHtml(u.id)}')" class="px-2.5 py-1 rounded-lg bg-rose-100 hover:bg-rose-200 text-rose-800 text-[11px] font-extrabold cursor-pointer">Padam</button>
+          </td>
+        </tr>
+      `).join('');
     }
 
     function registerNewSystemUser(e) {
       e.preventDefault();
-      systemUsersDB.push({
-        id: 'usr-' + Date.now(),
-        name: document.getElementById('new-sysuser-name').value.trim().toUpperCase(),
-        role: document.getElementById('new-sysuser-role').value,
-        password: document.getElementById('new-sysuser-pass').value.trim()
-      });
+      const name = document.getElementById('new-sysuser-name').value.trim().toUpperCase();
+      const role = document.getElementById('new-sysuser-role').value;
+      const password = document.getElementById('new-sysuser-pass').value;
+      systemUsersDB.push({ id: 'usr-' + Date.now(), name, role, password });
       e.target.reset();
       persistAllAppState();
       populateFrontUserSelect();
-      renderAdminSettingsUI();
+      renderSystemUsersTable();
       showToast('Akaun pengguna baharu berjaya didaftarkan.', 'success');
     }
 
-    function quickUpdateSysUserPassword(userId) {
-      const inp = document.getElementById(`quick-pass-${userId}`);
-      if (!inp || !inp.value.trim()) {
-        showToast('Sila masukkan kata laluan baharu.', 'warning');
-        return;
-      }
-      const u = systemUsersDB.find(item => item.id === userId);
-      if (u) u.password = inp.value.trim();
+    function moveSystemUserOrder(idx, delta) {
+      const newIdx = idx + delta;
+      if (newIdx < 0 || newIdx >= systemUsersDB.length) return;
+      const tmp = systemUsersDB[idx];
+      systemUsersDB[idx] = systemUsersDB[newIdx];
+      systemUsersDB[newIdx] = tmp;
       persistAllAppState();
-      renderAdminSettingsUI();
-      showToast('Kata laluan pengguna dikemaskini.', 'success');
+      populateFrontUserSelect();
+      renderSystemUsersTable();
     }
 
-    function openEditSysUserModal(userId) {
-      const u = systemUsersDB.find(item => item.id === userId);
+    function quickUpdateUserPass(usrId) {
+      const inp = document.getElementById(`quick-pass-${usrId}`);
+      if (!inp || !inp.value.trim()) return;
+      const u = systemUsersDB.find(x => x.id === usrId);
+      if (u) {
+        u.password = inp.value.trim();
+        inp.value = '';
+        persistAllAppState();
+        renderSystemUsersTable();
+        showToast(`Kata laluan bagi ${u.name} berjaya dikemaskini.`, 'success');
+      }
+    }
+
+    function openEditSysUserModal(usrId) {
+      const u = systemUsersDB.find(x => x.id === usrId);
       if (!u) return;
       document.getElementById('edit-sysuser-id').value = u.id;
       document.getElementById('edit-sysuser-name').value = u.name;
@@ -5063,56 +5167,54 @@
 
     function saveEditedSystemUser(e) {
       e.preventDefault();
-      const id = document.getElementById('edit-sysuser-id').value;
-      const u = systemUsersDB.find(item => item.id === id);
-      if (u) {
-        u.name = document.getElementById('edit-sysuser-name').value.trim().toUpperCase();
-        u.role = document.getElementById('edit-sysuser-role').value;
-        u.password = document.getElementById('edit-sysuser-pass').value.trim();
-      }
+      const usrId = document.getElementById('edit-sysuser-id').value;
+      const u = systemUsersDB.find(x => x.id === usrId);
+      if (!u) return;
+      u.name = document.getElementById('edit-sysuser-name').value.trim().toUpperCase();
+      u.role = document.getElementById('edit-sysuser-role').value;
+      u.password = document.getElementById('edit-sysuser-pass').value;
       closeEditSysUserModal();
       persistAllAppState();
       populateFrontUserSelect();
-      renderAdminSettingsUI();
-      showToast('Akaun pengguna berjaya dikemaskini.', 'success');
+      renderSystemUsersTable();
+      showToast('Maklumat akaun pengguna berjaya dikemaskini.', 'success');
     }
 
-    function deleteSystemUser(userId) {
+    function deleteSystemUser(usrId) {
       if (systemUsersDB.length <= 1) {
-        showToast('Sekurang-kurangnya satu akaun pengguna diperlukan.', 'warning');
+        showToast('Sekurang-kurangnya satu akaun pengguna mesti kekal.', 'warning');
         return;
       }
-      systemUsersDB = systemUsersDB.filter(u => u.id !== userId);
+      systemUsersDB = systemUsersDB.filter(u => u.id !== usrId);
       persistAllAppState();
       populateFrontUserSelect();
-      renderAdminSettingsUI();
-      showToast('Akaun pengguna dipadam.', 'info');
+      renderSystemUsersTable();
+      showToast('Akaun pengguna telah dipadam.', 'info');
     }
 
     // =========================================================================
-    // 16. INISIALISASI PERMULAAN APLIKASI
+    // 16. INISIALISASI APLIKASI & REFRESH UI
     // =========================================================================
     function refreshAllUI() {
+      syncFormDataWithProgram();
       populateClassFilterDropdowns();
-      renderProgramsList();
       renderProgramDropdowns();
+      renderProgramsList();
       renderStudentPickers();
-      renderCombinedTabUI();
       renderStudentDatabaseTable();
       renderDashboardStatsAndTable();
       renderLogsTable();
+      renderCombinedTabUI();
+      renderCombinedPreview();
     }
 
     window.addEventListener('resize', () => {
-      if (activeState.combinedPreviewZoomMode === 'fit') {
-        applyCombinedPreviewScale();
-      }
+      applyCombinedPreviewScale();
     });
 
     window.addEventListener('DOMContentLoaded', () => {
       populateFrontUserSelect();
       loadPersistedAppState();
-      refreshAllUI();
     });
   </script>
 </body>
